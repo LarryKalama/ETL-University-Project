@@ -1,0 +1,7 @@
+Sale_ID,Product,Amount,Date,Customer_ID
+1,Laptop,85000,2026-01-10,101
+2,Smartphone,45000,2026-01-15,102
+3,Laptop,92000,2026-01-20,101
+4,Desk Chair,28000,2026-02-05,103
+5,Office Desk,65000,2026-02-10,104
+6,Wireless Mouse,3500,2026-02-25,102

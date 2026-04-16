@@ -1,0 +1,6 @@
+[
+  {"Customer_ID": 101, "Name": "John Doe", "City": "Nairobi", "Age": 24},
+  {"Customer_ID": 102, "Name": "Jane Smith", "City": "Mombasa", "Age": 29},
+  {"Customer_ID": 103, "Name": "Alex Omondi", "City": "Kisumu", "Age": 35},
+  {"Customer_ID": 104, "Name": "Mary Wambui", "City": "Nairobi", "Age": null}
+]
